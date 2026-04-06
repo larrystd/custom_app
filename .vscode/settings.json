@@ -1,0 +1,10 @@
+{
+  "go.useLanguageServer": true,
+  "go.toolsManagement.checkForUpdates": "local",
+  "gopls": {
+    "ui.semanticTokens": true,
+    "usePlaceholders": true,
+    "staticcheck": true
+  },
+  "go.buildOnSave": "workspace"
+}

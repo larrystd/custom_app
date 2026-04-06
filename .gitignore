@@ -1,0 +1,15 @@
+# Secrets
+conf/env.production
+conf/remote.conf
+backend/.env
+backend-rust/.env
+
+# Build artifacts
+backend/server_linux
+backend/dist/
+backend-rust/target/
+frontend/dist/
+frontend/node_modules/
+
+# OS
+.DS_Store
